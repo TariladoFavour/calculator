@@ -70,6 +70,14 @@ equalTo.addEventListener("click", (event) => {
         display.value = operate(operator, Number(num1), Number(num2));
     justCalculated = true;
     }
-    
+})
+
+const clearBtn = document.querySelector(".clear");
+clearBtn.addEventListener("click", (event) => {
+    num1 = "";
+    num2 = "";
+    operator = "";
+    justCalculated = false;
+    display.value = "";
 })
 
